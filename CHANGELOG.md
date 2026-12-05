@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### CS35L41
+
+- Added ASUS ROG Flow X16 GV601V (2023) support (`CSC3551`, subsystem `1043:1493`) over Intel LPSS SPI with internal boost, reusing the Rev B2 29.63.1 DSP firmware shared with `1043:1C9F` and the linux-firmware speaker protection tunings for speaker IDs 0 and 1.
+
 ## [1.2.1] - 2026-11-24
 
 ### CS35L41

@@ -67,6 +67,7 @@ AppleHDA and AppleALC provide the codec route. CirrusAudioFixup manages the ampl
 | ---------------------------------- | ------------ | --------- | --- | ------ | ------- |
 | Alienware x17 R2                   | `1028:0B28`  | CS35L41   | SPI | ALC289 | Working |
 | ASUS ROG Flow X13 GV302 (2023)     | `1043:1533`  | CS35L41   | I2C | ALC294 | Working |
+| ASUS ROG Flow X16 GV601V (2023)    | `1043:1493`  | CS35L41   | SPI | ALC285 | Working |
 | ASUS ROG Strix G16 G614JI          | `1043:1C9F`  | CS35L41   | SPI | ALC285 | Working |
 | ASUS ROG Strix G17 G713P (2023)    | `1043:1D1F`  | CS35L41   | I2C | ALC294 | Working |
 | ASUS Zenbook 14 UM3402Y            | `1043:1683`  | CS35L41   | I2C | ALC294 | Working |

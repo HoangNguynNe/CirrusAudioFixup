@@ -176,6 +176,8 @@ int main(){
  struct Board {const char* name;uint16_t vendor,device;uint32_t speaker,leftFirst;core::BusTransportType bus;};
  const Board boards[]{
   {"HP ZBook Fury 16 G9 / issue #3",0x103c,0x89c6,UINT32_MAX,1,core::BusTransportType::SPI},
+  {"ASUS ROG Flow X16 GV601V speaker 0",0x1043,0x1493,0,0,core::BusTransportType::SPI},
+  {"ASUS ROG Flow X16 GV601V speaker 1",0x1043,0x1493,1,0,core::BusTransportType::SPI},
   {"ASUS G614JI speaker 0 / issue #5",0x1043,0x1c9f,0,0,core::BusTransportType::SPI},
   {"ASUS G614JI speaker 1 / issue #5",0x1043,0x1c9f,1,0,core::BusTransportType::SPI},
   {"ASUS Zenbook UM3402Y",0x1043,0x1683,1,0,core::BusTransportType::I2C},
